@@ -14,7 +14,7 @@
     "body-parser": "^1.18.3",
     "express": "^4.16.4",
     "jsonwebtoken": "^8.0.1",
-    "mongoose": "^5.4.19",
+    "mongoose": "^6.13.13",
     "socket.io": "^2.2.0"
   },
   "devDependencies": {
